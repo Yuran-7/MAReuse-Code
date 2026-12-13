@@ -1,0 +1,4 @@
+N_PREDICTS = 40
+LEN_THRESHOLD = 5
+TOP_P = 0.8
+TREE_PATH = "fixed61"

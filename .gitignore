@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+/outputs/
+/checkpoints/
+/datasets/gsm8k/*
+!/datasets/gsm8k/gsm8k_all.jsonl
+/datasets/humaneval/*
+!/datasets/humaneval/humaneval-py.jsonl
+/datasets/MMLU/*
+!/datasets/MMLU/mmlu_val_153.jsonl
+/MyAgent/speculation/racer/automaton/build/
+/MyAgent/speculation/racer/automaton/Automaton*.so
